@@ -23,5 +23,6 @@ backgrounds.
   computing.
 
 ## Contributing
-Contributions are welcome! Please check the repository for guidelines
-on how to contribute.
+Contributions are welcome! Please check the 
+[repository](https://codeberg.org/mkhellat/openqcp-lab) 
+for guidelines on how to contribute.
