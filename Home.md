@@ -1,6 +1,4 @@
-[!OpenQCP-Lab logo](images/logo-openqcp-2.png)
-
-# openqcp-lab
+# <img src="images/logo-openqcp-2.png" alt="openqcp-lab Logo" width="20%">
 
 **A collection of educational projects for quantum computing labs and
   workshops.**
